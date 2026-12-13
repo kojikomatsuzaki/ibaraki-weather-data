@@ -38,10 +38,12 @@ def get_latest_times(session, station_id=ENTRY_STA_ID):
     return latest, url
 
 
-def get_station_master(session, obs_data_chg_time):
+def get_station_master(session, master_data_chg_time):
+    # サイト側JSはマスタ取得に masterDataChgTime を使う。
+    # obsDataChgTime は観測データJSON用で、値が異なる場合がある。
     url = (
         f"{BASE_URL}/Static/Common/"
-        f"GetStaMasterList_{obs_data_chg_time}.json"
+        f"GetStaMasterList_{master_data_chg_time}.json"
     )
     response = session.get(url, timeout=30)
     response.raise_for_status()
@@ -58,6 +60,17 @@ def rainfall_url(station_id, latest_time, obs_data_chg_time):
     return (
         f"{BASE_URL}/Static/Sta/"
         f"GetRainfallStaData_{latest_time}_{station_id}_{obs_data_chg_time}.json"
+    )
+
+
+def dynamic_rainfall_url(station_id, latest_time, obs_data_chg_time):
+    # サイト側JSの GetStaticOrDynamicData と同じ動的エンドポイント。
+    obs_time = datetime.strptime(latest_time, "%Y%m%d%H%M").strftime(
+        "%Y/%m/%d %H:%M"
+    )
+    return (
+        f"{BASE_URL}/Sta/GetRainfallStaData"
+        f"?obsTime={obs_time}&obsStaId={station_id}&{obs_data_chg_time}"
     )
 
 
@@ -84,6 +97,19 @@ def get_rainfall_with_fallback(session, station_id, start_time, obs_data_chg_tim
                 "url": url,
             }
         )
+
+        if response.status_code == 404:
+            # 静的JSONが生成されていない場合は動的エンドポイントへ
+            # フォールバックする（サイト側JSと同じ方式）。
+            url = dynamic_rainfall_url(station_id, candidate, obs_data_chg_time)
+            response = session.get(url, timeout=30)
+            attempts.append(
+                {
+                    "time": candidate,
+                    "http_status": response.status_code,
+                    "url": url,
+                }
+            )
 
         if response.status_code == 200:
             data = response.json()
@@ -147,15 +173,17 @@ def main():
     system_latest_time = latest["systemLatestTime"]
     rain_sta_latest_time = latest.get("rainStaLatestTime", system_latest_time)
     obs_data_chg_time = latest["obsDataChgTime"]
+    master_data_chg_time = latest.get("masterDataChgTime", obs_data_chg_time)
     retrieved_at = datetime.now(timezone.utc).isoformat()
 
     print("entryUrl:", entry_url)
     print("systemLatestTime:", system_latest_time)
     print("rainStaLatestTime:", rain_sta_latest_time)
     print("obsDataChgTime:", obs_data_chg_time)
+    print("masterDataChgTime:", master_data_chg_time)
     print("fallbackWindowMinutes:", FALLBACK_STEPS * 10)
 
-    master, master_url = get_station_master(session, obs_data_chg_time)
+    master, master_url = get_station_master(session, master_data_chg_time)
     rainfall_stations = extract_rainfall_stations(master)
 
     print("全マスタ件数:", len(master))
@@ -165,7 +193,7 @@ def main():
         rainfall_stations = rainfall_stations[:TEST_LIMIT]
         print("テスト取得件数:", len(rainfall_stations))
 
-    master_path = MASTER_DIR / f"rainfall_stations_{obs_data_chg_time}.json"
+    master_path = MASTER_DIR / f"rainfall_stations_{master_data_chg_time}.json"
     if not master_path.exists():
         save_json(
             master_path,
@@ -174,6 +202,7 @@ def main():
                 "retrieved_via": entry_url,
                 "retrieved_at": retrieved_at,
                 "obs_data_chg_time": obs_data_chg_time,
+                "master_data_chg_time": master_data_chg_time,
                 "station_count": len(extract_rainfall_stations(master)),
                 "stations": extract_rainfall_stations(master),
             },
@@ -260,6 +289,7 @@ def main():
         "system_latest_time": system_latest_time,
         "rain_sta_latest_time": rain_sta_latest_time,
         "obs_data_chg_time": obs_data_chg_time,
+        "master_data_chg_time": master_data_chg_time,
         "fallback_window_minutes": FALLBACK_STEPS * 10,
         "requested": len(rainfall_stations),
         "success": success,
