@@ -1,142 +1,88 @@
 {
   "alpha": true,
-  "snapshot": "202611101210",
-  "retrievedAt": "2026-11-10T03:30:02.608032+00:00",
-  "rainStaLatestTime": "202611101210",
+  "snapshot": "202612131440",
+  "retrievedAt": "2026-12-13T05:56:05.427031+00:00",
+  "rainStaLatestTime": "202612131440",
   "requested": 3,
-  "success": 0,
-  "unavailableCount": 3,
+  "success": 3,
+  "unavailableCount": 0,
   "fallbackUsed": 0,
-  "stations": [],
-  "unavailable": [
+  "stations": [
     {
       "staId": 1,
       "staName": "茨城町役場",
-      "status": "not_found_at_requested_times",
-      "error": "rainfall JSON not found within 60 minutes from 202611101210",
-      "attempts": [
-        {
-          "time": "202611101210",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101210_1_20260930112637.json"
-        },
-        {
-          "time": "202611101200",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101200_1_20260930112637.json"
-        },
-        {
-          "time": "202611101150",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101150_1_20260930112637.json"
-        },
-        {
-          "time": "202611101140",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101140_1_20260930112637.json"
-        },
-        {
-          "time": "202611101130",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101130_1_20260930112637.json"
-        },
-        {
-          "time": "202611101120",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101120_1_20260930112637.json"
-        },
-        {
-          "time": "202611101110",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101110_1_20260930112637.json"
-        }
-      ]
+      "cityName": "茨城町",
+      "officeName": "水戸土木事務所",
+      "riverName": "涸沼川",
+      "lat": 36.286944,
+      "lon": 140.424167,
+      "obsTime": "2026/12/13 14:40",
+      "resolvedLatestTime": "202612131440",
+      "fallbackSteps": 0,
+      "sourceUrl": "https://kasen-pref-ibaraki.jp/Sta/GetRainfallStaData?obsTime=2026/12/13 14:40&obsStaId=1&20260930112637",
+      "hourRain": {
+        "time": "2026/12/13 14:40",
+        "data": "****",
+        "lvl": -1,
+        "upDown": ""
+      },
+      "cumulativeRain": {
+        "time": "2026/12/13 14:40",
+        "data": "****",
+        "lvl": -1,
+        "upDown": ""
+      }
     },
     {
       "staId": 2,
       "staName": "内原支所",
-      "status": "not_found_at_requested_times",
-      "error": "rainfall JSON not found within 60 minutes from 202611101210",
-      "attempts": [
-        {
-          "time": "202611101210",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101210_2_20260930112637.json"
-        },
-        {
-          "time": "202611101200",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101200_2_20260930112637.json"
-        },
-        {
-          "time": "202611101150",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101150_2_20260930112637.json"
-        },
-        {
-          "time": "202611101140",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101140_2_20260930112637.json"
-        },
-        {
-          "time": "202611101130",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101130_2_20260930112637.json"
-        },
-        {
-          "time": "202611101120",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101120_2_20260930112637.json"
-        },
-        {
-          "time": "202611101110",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101110_2_20260930112637.json"
-        }
-      ]
+      "cityName": "水戸市",
+      "officeName": "水戸土木事務所",
+      "riverName": "涸沼川",
+      "lat": 36.362222,
+      "lon": 140.356389,
+      "obsTime": "2026/12/13 14:40",
+      "resolvedLatestTime": "202612131440",
+      "fallbackSteps": 0,
+      "sourceUrl": "https://kasen-pref-ibaraki.jp/Sta/GetRainfallStaData?obsTime=2026/12/13 14:40&obsStaId=2&20260930112637",
+      "hourRain": {
+        "time": "2026/12/13 14:40",
+        "data": "****",
+        "lvl": -1,
+        "upDown": ""
+      },
+      "cumulativeRain": {
+        "time": "2026/12/13 14:40",
+        "data": "****",
+        "lvl": -1,
+        "upDown": ""
+      }
     },
     {
       "staId": 3,
       "staName": "岩間支所",
-      "status": "not_found_at_requested_times",
-      "error": "rainfall JSON not found within 60 minutes from 202611101210",
-      "attempts": [
-        {
-          "time": "202611101210",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101210_3_20260930112637.json"
-        },
-        {
-          "time": "202611101200",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101200_3_20260930112637.json"
-        },
-        {
-          "time": "202611101150",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101150_3_20260930112637.json"
-        },
-        {
-          "time": "202611101140",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101140_3_20260930112637.json"
-        },
-        {
-          "time": "202611101130",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101130_3_20260930112637.json"
-        },
-        {
-          "time": "202611101120",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101120_3_20260930112637.json"
-        },
-        {
-          "time": "202611101110",
-          "http_status": 404,
-          "url": "https://kasen-pref-ibaraki.jp/Static/Sta/GetRainfallStaData_202611101110_3_20260930112637.json"
-        }
-      ]
+      "cityName": "笠間市",
+      "officeName": "水戸土木事務所",
+      "riverName": "涸沼川",
+      "lat": 36.298056,
+      "lon": 140.292778,
+      "obsTime": "2026/12/13 14:40",
+      "resolvedLatestTime": "202612131440",
+      "fallbackSteps": 0,
+      "sourceUrl": "https://kasen-pref-ibaraki.jp/Sta/GetRainfallStaData?obsTime=2026/12/13 14:40&obsStaId=3&20260930112637",
+      "hourRain": {
+        "time": "2026/12/13 14:40",
+        "data": "****",
+        "lvl": -1,
+        "upDown": ""
+      },
+      "cumulativeRain": {
+        "time": "2026/12/13 14:40",
+        "data": "****",
+        "lvl": -1,
+        "upDown": ""
+      }
     }
-  ]
+  ],
+  "unavailable": []
 }
