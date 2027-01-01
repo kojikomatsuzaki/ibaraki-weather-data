@@ -1,0 +1,19 @@
+{
+  "retrieved_at": "2027-01-01T17:18:53.100369+00:00",
+  "entry_url": "https://kasen-pref-ibaraki.jp/Sta/RainfallSta?obsStaId=1",
+  "system_latest_time": "202701020200",
+  "rain_sta_latest_time": "202701020200",
+  "obs_data_chg_time": "20260930112637",
+  "master_data_chg_time": "20261110131852",
+  "fallback_window_minutes": 60,
+  "requested": 3,
+  "success": 3,
+  "unavailable": 0,
+  "fallback_used": 0,
+  "resolved_latest_times": {
+    "1": "202701020200",
+    "2": "202701020200",
+    "3": "202701020200"
+  },
+  "unavailable_stations": []
+}
