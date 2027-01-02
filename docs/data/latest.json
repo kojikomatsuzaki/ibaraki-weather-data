@@ -1,8 +1,8 @@
 {
   "alpha": true,
-  "snapshot": "202701020810",
-  "retrievedAt": "2027-01-01T23:30:52.600206+00:00",
-  "rainStaLatestTime": "202701020810",
+  "snapshot": "202701021440",
+  "retrievedAt": "2027-01-02T05:57:46.157624+00:00",
+  "rainStaLatestTime": "202701021440",
   "requested": 3,
   "success": 3,
   "unavailableCount": 0,
@@ -16,18 +16,18 @@
       "riverName": "涸沼川",
       "lat": 36.286944,
       "lon": 140.424167,
-      "obsTime": "2027/01/02 08:10",
-      "resolvedLatestTime": "202701020810",
+      "obsTime": "2027/01/02 14:40",
+      "resolvedLatestTime": "202701021440",
       "fallbackSteps": 0,
-      "sourceUrl": "https://kasen-pref-ibaraki.jp/Sta/GetRainfallStaData?obsTime=2027/01/02 08:10&obsStaId=1&20260930112637",
+      "sourceUrl": "https://kasen-pref-ibaraki.jp/Sta/GetRainfallStaData?obsTime=2027/01/02 14:40&obsStaId=1&20260930112637",
       "hourRain": {
-        "time": "2027/01/02 08:10",
+        "time": "2027/01/02 14:40",
         "data": "****",
         "lvl": -1,
         "upDown": ""
       },
       "cumulativeRain": {
-        "time": "2027/01/02 08:10",
+        "time": "2027/01/02 14:40",
         "data": "****",
         "lvl": -1,
         "upDown": ""
@@ -41,18 +41,18 @@
       "riverName": "涸沼川",
       "lat": 36.362222,
       "lon": 140.356389,
-      "obsTime": "2027/01/02 08:10",
-      "resolvedLatestTime": "202701020810",
+      "obsTime": "2027/01/02 14:40",
+      "resolvedLatestTime": "202701021440",
       "fallbackSteps": 0,
-      "sourceUrl": "https://kasen-pref-ibaraki.jp/Sta/GetRainfallStaData?obsTime=2027/01/02 08:10&obsStaId=2&20260930112637",
+      "sourceUrl": "https://kasen-pref-ibaraki.jp/Sta/GetRainfallStaData?obsTime=2027/01/02 14:40&obsStaId=2&20260930112637",
       "hourRain": {
-        "time": "2027/01/02 08:10",
+        "time": "2027/01/02 14:40",
         "data": "****",
         "lvl": -1,
         "upDown": ""
       },
       "cumulativeRain": {
-        "time": "2027/01/02 08:10",
+        "time": "2027/01/02 14:40",
         "data": "****",
         "lvl": -1,
         "upDown": ""
@@ -66,18 +66,18 @@
       "riverName": "涸沼川",
       "lat": 36.298056,
       "lon": 140.292778,
-      "obsTime": "2027/01/02 08:10",
-      "resolvedLatestTime": "202701020810",
+      "obsTime": "2027/01/02 14:40",
+      "resolvedLatestTime": "202701021440",
       "fallbackSteps": 0,
-      "sourceUrl": "https://kasen-pref-ibaraki.jp/Sta/GetRainfallStaData?obsTime=2027/01/02 08:10&obsStaId=3&20260930112637",
+      "sourceUrl": "https://kasen-pref-ibaraki.jp/Sta/GetRainfallStaData?obsTime=2027/01/02 14:40&obsStaId=3&20260930112637",
       "hourRain": {
-        "time": "2027/01/02 08:10",
+        "time": "2027/01/02 14:40",
         "data": "****",
         "lvl": -1,
         "upDown": ""
       },
       "cumulativeRain": {
-        "time": "2027/01/02 08:10",
+        "time": "2027/01/02 14:40",
         "data": "****",
         "lvl": -1,
         "upDown": ""
